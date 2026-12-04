@@ -1,16 +1,727 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:15:40.821Z",
+  "generatedAt": "2026-12-04T07:54:52.889Z",
   "timezone": "America/Chicago",
   "displayName": "Austin",
   "owner": "AustinPoulson",
   "location": "Plymouth, Minnesota",
   "sources": {
-    "weather": {
+    "horror": {
       "status": "fresh",
-      "lastAttemptAt": "2026-12-03T07:15:40.821Z",
-      "lastSuccessAt": "2026-12-03T07:15:40.821Z",
+      "lastAttemptAt": "2026-12-04T07:54:52.889Z",
+      "lastSuccessAt": "2026-12-04T07:54:52.889Z",
       "error": null,
+      "data": {
+        "stories": [
+          {
+            "id": "https://bloody-disgusting.com/?p=3977322",
+            "title": "‘House of the Dragon’s Emma D’Arcy Joins Zendaya in Alex Garland’s New Sci-Fi Movie for A24",
+            "url": "https://bloody-disgusting.com/movie/3977322/emma-d-arcy-alex-garland-sci-fi-movie-zendaya/",
+            "publishedAt": "2026-12-02T21:02:36.000Z",
+            "topics": [
+              "Tech & identity"
+            ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977294",
+            "title": "‘The Extra’: New Line Options Sci-fi Horror Novella With ‘Widow’s Bay’ Director Attached",
+            "url": "https://bloody-disgusting.com/movie/3977294/the-extra-novella-annie-neugebauer-hiro-murai/",
+            "publishedAt": "2026-12-02T17:26:19.000Z",
+            "topics": [
+              "Tech & identity",
+              "Horror"
+            ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977276",
+            "title": "1990s Cult Classic ‘Jack Frost’ Returns to VHS With New Release from MVD Entertainment",
+            "url": "https://bloody-disgusting.com/home-video/3977276/1990s-cult-classic-jack-frost-returns-to-vhs-with-new-release-from-mvd-entertainment/",
+            "publishedAt": "2026-12-02T16:25:07.000Z",
+            "topics": [
+              "Folk & ritual"
+            ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977468",
+            "title": "‘Violent Night 2’ Review: David Harbour Delivers More Holiday Carnage in an Uneven Sequel",
+            "url": "https://bloody-disgusting.com/reviews/3977468/violent-night-2-review-david-harbour-delivers-more-holiday-carnage-in-an-uneven-sequel/",
+            "publishedAt": "2026-12-04T00:09:39.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977466",
+            "title": "American Film Institute Names ‘Obsession’ and ‘Widow’s Bay’ as Best of 2026",
+            "url": "https://bloody-disgusting.com/movie/3977466/obsession-widows-bay-afi-top-10-2026/",
+            "publishedAt": "2026-12-03T23:40:13.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977453",
+            "title": "Barbara Crampton & Lin Shaye-Starring Haunted House Horror ‘The Possession at Gladstone Manor’ Sets February Release",
+            "url": "https://bloody-disgusting.com/movie/3977453/barbara-crampton-lin-shaye-starring-haunted-house-horror-the-possession-at-gladstone-manor-sets-february-release/",
+            "publishedAt": "2026-12-03T19:40:35.000Z",
+            "topics": [
+              "Horror"
+            ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977450",
+            "title": "Dead Meat’s Anthology Movie ‘Fresh Meat’ Acquired by Shudder, Starts Streaming This Month",
+            "url": "https://bloody-disgusting.com/movie/3977450/fresh-meat-movie-anthology-dead-meat-shudder/",
+            "publishedAt": "2026-12-03T19:27:45.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977442",
+            "title": "Gory Yakuza Manga ‘Ichi the Killer’ To Get New Animated Feature Adaptation",
+            "url": "https://bloody-disgusting.com/movie/3977442/gory-yakuza-manga-ichi-the-killer-to-get-new-animated-feature-adaptation/",
+            "publishedAt": "2026-12-03T18:41:28.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977440",
+            "title": "‘Gremlins 3’ Director Chris Columbus Promises Practical Puppets Will “Knock Your Socks Off”",
+            "url": "https://bloody-disgusting.com/movie/3977440/gremlins-3-chris-columbus-puppets-practical-effects-mogwai/",
+            "publishedAt": "2026-12-03T18:37:52.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3977397",
+            "title": "Lucy Hale Is Trapped 60 Feet in the Air in Survival Thriller ‘The Watchtower’",
+            "url": "https://bloody-disgusting.com/movie/3977397/lucy-hale-is-trapped-60-feet-in-the-air-in-survival-thriller-the-watchtower/",
+            "publishedAt": "2026-12-03T17:34:11.000Z",
+            "topics": [
+              "Horror"
+            ],
+            "source": "Bloody Disgusting"
+          }
+        ],
+        "source": "Bloody Disgusting"
+      }
+    },
+    "news": {
+      "status": "fresh",
+      "lastAttemptAt": "2026-12-04T07:54:52.889Z",
+      "lastSuccessAt": "2026-12-04T07:54:52.889Z",
+      "error": null,
+      "data": {
+        "stories": [
+          {
+            "id": 50757204,
+            "title": "Future of Software Is Open Source",
+            "url": "https://bexx.io/post/future-of-software-is-open-source/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50757204",
+            "publishedAt": "2026-12-04T06:34:56.000Z",
+            "score": 10,
+            "comments": 4,
+            "topics": [
+              "Web & tools",
+              "Systems & privacy"
+            ]
+          },
+          {
+            "id": 50736464,
+            "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+            "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
+            "publishedAt": "2026-12-02T21:26:00.000Z",
+            "score": 988,
+            "comments": 228,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50749376,
+            "title": "Prelude 9B open European model",
+            "url": "https://openeurollm.eu/blog/prelude-announcement",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50749376",
+            "publishedAt": "2026-12-03T17:32:51.000Z",
+            "score": 872,
+            "comments": 219,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50754860,
+            "title": "I quit big tech to build with AI",
+            "url": "https://drawsolve.com/blog/building-with-ai",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
+            "publishedAt": "2026-12-04T00:55:48.000Z",
+            "score": 484,
+            "comments": 248,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50747624,
+            "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50747624",
+            "publishedAt": "2026-12-03T15:52:34.000Z",
+            "score": 481,
+            "comments": 159,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50740535,
+            "title": "Agent harnesses need their eBPF",
+            "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50740535",
+            "publishedAt": "2026-12-03T03:55:54.000Z",
+            "score": 286,
+            "comments": 86,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50745164,
+            "title": "All software sucks (2007)",
+            "url": "https://harmful.cat-v.org/software/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50745164",
+            "publishedAt": "2026-12-03T13:16:56.000Z",
+            "score": 197,
+            "comments": 233,
+            "topics": [
+              "Web & tools"
+            ]
+          },
+          {
+            "id": 50754549,
+            "title": "Personal Finance in Claude",
+            "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
+            "publishedAt": "2026-12-04T00:23:05.000Z",
+            "score": 151,
+            "comments": 144,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50756365,
+            "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+            "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
+            "publishedAt": "2026-12-04T04:14:12.000Z",
+            "score": 147,
+            "comments": 120,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50751730,
+            "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+            "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50751730",
+            "publishedAt": "2026-12-03T20:12:29.000Z",
+            "score": 110,
+            "comments": 50,
+            "topics": [
+              "Systems & privacy"
+            ]
+          },
+          {
+            "id": 50752625,
+            "title": "Honeypots that hack the hacking agent back",
+            "url": "https://github.com/NebuSec/ArtexPot",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50752625",
+            "publishedAt": "2026-12-03T21:20:34.000Z",
+            "score": 77,
+            "comments": 22,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50755297,
+            "title": "Am I a developer or just a good Googler? (2013)",
+            "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50755297",
+            "publishedAt": "2026-12-04T01:49:01.000Z",
+            "score": 52,
+            "comments": 21,
+            "topics": [
+              "Web & tools"
+            ]
+          }
+        ],
+        "topics": [
+          {
+            "name": "AI & agents",
+            "count": 8
+          },
+          {
+            "name": "Web & tools",
+            "count": 3
+          },
+          {
+            "name": "Graphics",
+            "count": 0
+          },
+          {
+            "name": "Systems & privacy",
+            "count": 2
+          }
+        ],
+        "sampledCount": 59,
+        "matchedCount": 12,
+        "source": "Hacker News"
+      }
+    },
+    "github": {
+      "status": "fresh",
+      "lastAttemptAt": "2026-12-04T07:54:52.889Z",
+      "lastSuccessAt": "2026-12-04T07:54:52.889Z",
+      "error": null,
+      "data": {
+        "owner": "AustinPoulson",
+        "repositories": [
+          {
+            "name": "abyss",
+            "url": "https://github.com/AustinPoulson/abyss",
+            "description": "",
+            "language": "JavaScript",
+            "stars": 0,
+            "pushedAt": "2026-09-16T16:13:04Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          },
+          {
+            "name": "HomePage",
+            "url": "https://github.com/AustinPoulson/HomePage",
+            "description": "Custom home page for my browser",
+            "language": "JavaScript",
+            "stars": 0,
+            "pushedAt": "2025-08-04T22:02:04Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          },
+          {
+            "name": "devScripts",
+            "url": "https://github.com/AustinPoulson/devScripts",
+            "description": "Some scripts to make dev work easier",
+            "language": "Batchfile",
+            "stars": 0,
+            "pushedAt": "2024-03-24T02:41:31Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          },
+          {
+            "name": "RataTaskr",
+            "url": "https://github.com/AustinPoulson/RataTaskr",
+            "description": "Library of tools to aggregate data",
+            "language": "JavaScript",
+            "stars": 0,
+            "pushedAt": "2024-12-03T23:30:50Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          }
+        ],
+        "activity": [
+          {
+            "date": "2026-11-07",
+            "count": 0
+          },
+          {
+            "date": "2026-11-08",
+            "count": 0
+          },
+          {
+            "date": "2026-11-09",
+            "count": 0
+          },
+          {
+            "date": "2026-11-10",
+            "count": 0
+          },
+          {
+            "date": "2026-11-11",
+            "count": 0
+          },
+          {
+            "date": "2026-11-12",
+            "count": 0
+          },
+          {
+            "date": "2026-11-13",
+            "count": 0
+          },
+          {
+            "date": "2026-11-14",
+            "count": 0
+          },
+          {
+            "date": "2026-11-15",
+            "count": 0
+          },
+          {
+            "date": "2026-11-16",
+            "count": 0
+          },
+          {
+            "date": "2026-11-17",
+            "count": 0
+          },
+          {
+            "date": "2026-11-18",
+            "count": 0
+          },
+          {
+            "date": "2026-11-19",
+            "count": 0
+          },
+          {
+            "date": "2026-11-20",
+            "count": 0
+          },
+          {
+            "date": "2026-11-21",
+            "count": 0
+          },
+          {
+            "date": "2026-11-22",
+            "count": 0
+          },
+          {
+            "date": "2026-11-23",
+            "count": 0
+          },
+          {
+            "date": "2026-11-24",
+            "count": 0
+          },
+          {
+            "date": "2026-11-25",
+            "count": 0
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0
+          },
+          {
+            "date": "2026-11-27",
+            "count": 0
+          },
+          {
+            "date": "2026-11-28",
+            "count": 0
+          },
+          {
+            "date": "2026-11-29",
+            "count": 0
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0
+          },
+          {
+            "date": "2026-12-01",
+            "count": 0
+          },
+          {
+            "date": "2026-12-02",
+            "count": 0
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0
+          },
+          {
+            "date": "2026-12-04",
+            "count": 0
+          }
+        ],
+        "totalCommits": 0,
+        "scope": "Commits on default branches of tracked public repositories; all contributors."
+      }
+    },
+    "television": {
+      "status": "fresh",
+      "lastAttemptAt": "2026-12-04T07:54:52.889Z",
+      "lastSuccessAt": "2026-12-04T07:54:52.889Z",
+      "error": null,
+      "data": {
+        "episodes": [
+          {
+            "id": 3665761,
+            "title": "Nocturne",
+            "episode": "Grey Skies",
+            "season": 1,
+            "number": 7,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3665761/nocturne-1x07-grey-skies",
+            "showUrl": "https://www.tvmaze.com/shows/66811/nocturne",
+            "genres": [
+              "Drama",
+              "Crime",
+              "Thriller"
+            ],
+            "channel": "Apple TV",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3804446,
+            "title": "The Devil's Hour",
+            "episode": "What Would Be",
+            "season": 3,
+            "number": 1,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3804446/the-devils-hour-3x01-what-would-be",
+            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
+            "genres": [
+              "Thriller"
+            ],
+            "channel": "Prime Video",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3838305,
+            "title": "The Devil's Hour",
+            "episode": "Awakenings",
+            "season": 3,
+            "number": 2,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3838305/the-devils-hour-3x02-awakenings",
+            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
+            "genres": [
+              "Thriller"
+            ],
+            "channel": "Prime Video",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3838306,
+            "title": "The Devil's Hour",
+            "episode": "The Anomaly",
+            "season": 3,
+            "number": 3,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3838306/the-devils-hour-3x03-the-anomaly",
+            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
+            "genres": [
+              "Thriller"
+            ],
+            "channel": "Prime Video",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3838307,
+            "title": "The Devil's Hour",
+            "episode": "The Dreams in Which I'm Dying",
+            "season": 3,
+            "number": 4,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3838307/the-devils-hour-3x04-the-dreams-in-which-im-dying",
+            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
+            "genres": [
+              "Thriller"
+            ],
+            "channel": "Prime Video",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3838308,
+            "title": "The Devil's Hour",
+            "episode": "3:34",
+            "season": 3,
+            "number": 5,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3838308/the-devils-hour-3x05-334",
+            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
+            "genres": [
+              "Thriller"
+            ],
+            "channel": "Prime Video",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3817390,
+            "title": "Yellowjackets",
+            "episode": "She's Made of Iron, Sir",
+            "season": 4,
+            "number": 3,
+            "date": "2026-12-04",
+            "airstamp": "2026-12-04T12:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3817390/yellowjackets-4x03-shes-made-of-iron-sir",
+            "showUrl": "https://www.tvmaze.com/shows/36672/yellowjackets",
+            "genres": [
+              "Drama",
+              "Horror",
+              "Supernatural"
+            ],
+            "channel": "Paramount+",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3795290,
+            "title": "Honey",
+            "episode": "Episode 5",
+            "season": 1,
+            "number": 5,
+            "date": "2026-12-05",
+            "airstamp": "2026-12-05T06:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3795290/honey-1x05-episode-5",
+            "showUrl": "https://www.tvmaze.com/shows/83585/honey",
+            "genres": [
+              "Romance",
+              "Thriller",
+              "Espionage"
+            ],
+            "channel": "BBC iPlayer",
+            "scope": "Global streaming schedule"
+          },
+          {
+            "id": 3793969,
+            "title": "The Institute",
+            "episode": "The Scraper",
+            "season": 2,
+            "number": 5,
+            "date": "2026-12-06",
+            "airstamp": "2026-12-07T02:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3793969/the-institute-2x05-the-scraper",
+            "showUrl": "https://www.tvmaze.com/shows/77778/the-institute",
+            "genres": [
+              "Horror",
+              "Science-Fiction",
+              "Thriller"
+            ],
+            "channel": "MGM+",
+            "scope": "US broadcast"
+          },
+          {
+            "id": 3829170,
+            "title": "The Terrors of Jordan Mendoza",
+            "episode": "I'm in love!",
+            "season": 1,
+            "number": 13,
+            "date": "2026-12-06",
+            "airstamp": "2026-12-07T05:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3829170/the-terrors-of-jordan-mendoza-1x13-im-in-love",
+            "showUrl": "https://www.tvmaze.com/shows/86450/the-terrors-of-jordan-mendoza",
+            "genres": [
+              "Comedy",
+              "Horror"
+            ],
+            "channel": "Adult Swim",
+            "scope": "US broadcast"
+          },
+          {
+            "id": 3839639,
+            "title": "Fatal Attraction",
+            "episode": "A Plot so Evil",
+            "season": 17,
+            "number": 19,
+            "date": "2026-12-07",
+            "airstamp": "2026-12-08T02:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3839639/fatal-attraction-17x19-a-plot-so-evil",
+            "showUrl": "https://www.tvmaze.com/shows/4887/fatal-attraction",
+            "genres": [
+              "Drama",
+              "Crime",
+              "Thriller"
+            ],
+            "channel": "TV One",
+            "scope": "US broadcast"
+          },
+          {
+            "id": 3839640,
+            "title": "Fatal Attraction",
+            "episode": "Predator's Pull",
+            "season": 17,
+            "number": 20,
+            "date": "2026-12-07",
+            "airstamp": "2026-12-08T03:00:00+00:00",
+            "url": "https://www.tvmaze.com/episodes/3839640/fatal-attraction-17x20-predators-pull",
+            "showUrl": "https://www.tvmaze.com/shows/4887/fatal-attraction",
+            "genres": [
+              "Drama",
+              "Crime",
+              "Thriller"
+            ],
+            "channel": "TV One",
+            "scope": "US broadcast"
+          }
+        ],
+        "days": [
+          {
+            "date": "2026-12-04",
+            "count": 7
+          },
+          {
+            "date": "2026-12-05",
+            "count": 1
+          },
+          {
+            "date": "2026-12-06",
+            "count": 2
+          },
+          {
+            "date": "2026-12-07",
+            "count": 2
+          },
+          {
+            "date": "2026-12-08",
+            "count": 0
+          },
+          {
+            "date": "2026-12-09",
+            "count": 0
+          },
+          {
+            "date": "2026-12-10",
+            "count": 0
+          }
+        ],
+        "genres": [
+          "Horror",
+          "Science-Fiction",
+          "Thriller"
+        ],
+        "languages": [
+          "English"
+        ],
+        "source": "TVmaze"
+      }
+    },
+    "weather": {
+      "status": "stale",
+      "lastAttemptAt": "2026-12-04T07:54:52.889Z",
+      "lastSuccessAt": "2026-12-03T07:15:40.821Z",
+      "error": "fetch failed",
       "data": {
         "location": "Plymouth, Minnesota",
         "timezone": "America/Chicago",
@@ -781,766 +1492,6 @@
             0
           ]
         }
-      }
-    },
-    "horror": {
-      "status": "fresh",
-      "lastAttemptAt": "2026-12-03T07:15:40.821Z",
-      "lastSuccessAt": "2026-12-03T07:15:40.821Z",
-      "error": null,
-      "data": {
-        "stories": [
-          {
-            "id": "https://bloody-disgusting.com/?p=3977322",
-            "title": "‘House of the Dragon’s Emma D’Arcy Joins Zendaya in Alex Garland’s New Sci-Fi Movie for A24",
-            "url": "https://bloody-disgusting.com/movie/3977322/emma-d-arcy-alex-garland-sci-fi-movie-zendaya/",
-            "publishedAt": "2026-12-02T21:02:36.000Z",
-            "topics": [
-              "Tech & identity"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977294",
-            "title": "‘The Extra’: New Line Options Sci-fi Horror Novella With ‘Widow’s Bay’ Director Attached",
-            "url": "https://bloody-disgusting.com/movie/3977294/the-extra-novella-annie-neugebauer-hiro-murai/",
-            "publishedAt": "2026-12-02T17:26:19.000Z",
-            "topics": [
-              "Tech & identity",
-              "Horror"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977276",
-            "title": "1990s Cult Classic ‘Jack Frost’ Returns to VHS With New Release from MVD Entertainment",
-            "url": "https://bloody-disgusting.com/home-video/3977276/1990s-cult-classic-jack-frost-returns-to-vhs-with-new-release-from-mvd-entertainment/",
-            "publishedAt": "2026-12-02T16:25:07.000Z",
-            "topics": [
-              "Folk & ritual"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977112",
-            "title": "Cult Icon John Waters Names ‘Backrooms,’ ‘Buddy,’ and ‘Obsession’ as 2026’s Best Movies",
-            "url": "https://bloody-disgusting.com/movie/3977112/john-waters-best-2026-movies-backrooms-obsession-buddy/",
-            "publishedAt": "2026-11-30T20:51:01.000Z",
-            "topics": [
-              "Folk & ritual"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977338",
-            "title": "‘The Gallerist’s Natalie Portman and Cathy Yan on Turning a Corpse Into a Work of Art [Interview]",
-            "url": "https://bloody-disgusting.com/movie/3977338/the-gallerist-natalie-portman-cathy-yan-interview/",
-            "publishedAt": "2026-12-02T22:57:40.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977311",
-            "title": "Independent Spirit Awards – Horror Nominations Include Inde Navarrette for Best Performance and More",
-            "url": "https://bloody-disgusting.com/movie/3977311/independent-spirit-awards-horror-nominations-include-inde-navarrette-for-best-performance-and-more/",
-            "publishedAt": "2026-12-02T19:58:10.000Z",
-            "topics": [
-              "Horror"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977309",
-            "title": "‘Tourist Trap’ Getting New VHS Release From Full Moon Features",
-            "url": "https://bloody-disgusting.com/news/3977309/tourist-trap-vhs-release/",
-            "publishedAt": "2026-12-02T19:56:08.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977305",
-            "title": "Crispin Glover as Tommy Taffy Revealed in New Look at Creepypasta Movie ‘The Third Parent’",
-            "url": "https://bloody-disgusting.com/movie/3977305/crispin-glover-as-tommy-taffy-revealed-in-new-look-at-creepypasta-movie-the-third-parent/",
-            "publishedAt": "2026-12-02T18:59:24.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977301",
-            "title": "‘Fire in the Sky’ Getting All-New Collector’s Edition 4K Ultra HD Blu-ray From Shout Factory",
-            "url": "https://bloody-disgusting.com/movie/3977301/fire-in-the-sky-new-4k-blu-ray/",
-            "publishedAt": "2026-12-02T18:18:25.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3977287",
-            "title": "Netflix Renews ‘The Body’ for Season 2",
-            "url": "https://bloody-disgusting.com/news/3977287/the-body-season-2-renewed-netflix/",
-            "publishedAt": "2026-12-02T16:37:18.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          }
-        ],
-        "source": "Bloody Disgusting"
-      }
-    },
-    "news": {
-      "status": "fresh",
-      "lastAttemptAt": "2026-12-03T07:15:40.821Z",
-      "lastSuccessAt": "2026-12-03T07:15:40.821Z",
-      "error": null,
-      "data": {
-        "stories": [
-          {
-            "id": 50733838,
-            "title": "Truss: A programming language optimized for agent-written software",
-            "url": "https://github.com/finiteloop/truss",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50733838",
-            "publishedAt": "2026-12-02T18:51:35.000Z",
-            "score": 119,
-            "comments": 84,
-            "topics": [
-              "AI & agents",
-              "Web & tools"
-            ]
-          },
-          {
-            "id": 50730725,
-            "title": "Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC",
-            "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50730725",
-            "publishedAt": "2026-12-02T15:51:19.000Z",
-            "score": 95,
-            "comments": 19,
-            "topics": [
-              "AI & agents",
-              "Graphics"
-            ]
-          },
-          {
-            "id": 50718402,
-            "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-            "url": "https://www.aboutamazon.com/amazon-ergo",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50718402",
-            "publishedAt": "2026-12-01T17:52:30.000Z",
-            "score": 1789,
-            "comments": 701,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50735572,
-            "title": "Anthropic and OpenAI should release their secret internal models",
-            "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50735572",
-            "publishedAt": "2026-12-02T20:28:54.000Z",
-            "score": 683,
-            "comments": 436,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50736464,
-            "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-            "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50736464",
-            "publishedAt": "2026-12-02T21:26:00.000Z",
-            "score": 678,
-            "comments": 148,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50726701,
-            "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-            "url": "https://deepmind.google/models/gemma/cellgemma/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50726701",
-            "publishedAt": "2026-12-02T08:41:23.000Z",
-            "score": 572,
-            "comments": 113,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50732864,
-            "title": "The end of freelance web development",
-            "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50732864",
-            "publishedAt": "2026-12-02T18:00:41.000Z",
-            "score": 461,
-            "comments": 397,
-            "topics": [
-              "Web & tools"
-            ]
-          },
-          {
-            "id": 50729675,
-            "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-            "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50729675",
-            "publishedAt": "2026-12-02T14:48:05.000Z",
-            "score": 225,
-            "comments": 239,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50732593,
-            "title": "Fortnite is now available on Linux through Proton",
-            "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50732593",
-            "publishedAt": "2026-12-02T17:42:25.000Z",
-            "score": 204,
-            "comments": 136,
-            "topics": [
-              "Systems & privacy"
-            ]
-          },
-          {
-            "id": 50733215,
-            "title": "AI adoption is an org design problem",
-            "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50733215",
-            "publishedAt": "2026-12-02T18:22:32.000Z",
-            "score": 148,
-            "comments": 129,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50730306,
-            "title": "Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU",
-            "url": "https://pryzmera.com/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50730306",
-            "publishedAt": "2026-12-02T15:27:15.000Z",
-            "score": 145,
-            "comments": 57,
-            "topics": [
-              "Graphics"
-            ]
-          },
-          {
-            "id": 50731215,
-            "title": "Finding faster quantum algorithms with agents and formal verification",
-            "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50731215",
-            "publishedAt": "2026-12-02T16:20:23.000Z",
-            "score": 130,
-            "comments": 23,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50740535,
-            "title": "Agent harnesses need their eBPF",
-            "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50740535",
-            "publishedAt": "2026-12-03T03:55:54.000Z",
-            "score": 92,
-            "comments": 18,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50731233,
-            "title": "SubQSavant: 4M Context Window LLM",
-            "url": "https://subq.ai/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50731233",
-            "publishedAt": "2026-12-02T16:21:27.000Z",
-            "score": 56,
-            "comments": 15,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50715922,
-            "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
-            "url": "https://github.com/jordond/dfdu",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50715922",
-            "publishedAt": "2026-12-01T15:08:08.000Z",
-            "score": 34,
-            "comments": 7,
-            "topics": [
-              "Web & tools"
-            ]
-          },
-          {
-            "id": 50712085,
-            "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
-            "url": "https://jcoffey.dev/articles/open-source-theater/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50712085",
-            "publishedAt": "2026-12-01T08:09:27.000Z",
-            "score": 30,
-            "comments": 6,
-            "topics": [
-              "Systems & privacy"
-            ]
-          }
-        ],
-        "topics": [
-          {
-            "name": "AI & agents",
-            "count": 11
-          },
-          {
-            "name": "Web & tools",
-            "count": 3
-          },
-          {
-            "name": "Graphics",
-            "count": 2
-          },
-          {
-            "name": "Systems & privacy",
-            "count": 2
-          }
-        ],
-        "sampledCount": 59,
-        "matchedCount": 16,
-        "source": "Hacker News"
-      }
-    },
-    "github": {
-      "status": "fresh",
-      "lastAttemptAt": "2026-12-03T07:15:40.821Z",
-      "lastSuccessAt": "2026-12-03T07:15:40.821Z",
-      "error": null,
-      "data": {
-        "owner": "AustinPoulson",
-        "repositories": [
-          {
-            "name": "abyss",
-            "url": "https://github.com/AustinPoulson/abyss",
-            "description": "",
-            "language": "JavaScript",
-            "stars": 0,
-            "pushedAt": "2026-09-16T16:13:04Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          },
-          {
-            "name": "HomePage",
-            "url": "https://github.com/AustinPoulson/HomePage",
-            "description": "Custom home page for my browser",
-            "language": "JavaScript",
-            "stars": 0,
-            "pushedAt": "2025-08-04T22:02:04Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          },
-          {
-            "name": "devScripts",
-            "url": "https://github.com/AustinPoulson/devScripts",
-            "description": "Some scripts to make dev work easier",
-            "language": "Batchfile",
-            "stars": 0,
-            "pushedAt": "2024-03-24T02:41:31Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          },
-          {
-            "name": "RataTaskr",
-            "url": "https://github.com/AustinPoulson/RataTaskr",
-            "description": "Library of tools to aggregate data",
-            "language": "JavaScript",
-            "stars": 0,
-            "pushedAt": "2024-12-03T23:30:50Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          }
-        ],
-        "activity": [
-          {
-            "date": "2026-11-06",
-            "count": 0
-          },
-          {
-            "date": "2026-11-07",
-            "count": 0
-          },
-          {
-            "date": "2026-11-08",
-            "count": 0
-          },
-          {
-            "date": "2026-11-09",
-            "count": 0
-          },
-          {
-            "date": "2026-11-10",
-            "count": 0
-          },
-          {
-            "date": "2026-11-11",
-            "count": 0
-          },
-          {
-            "date": "2026-11-12",
-            "count": 0
-          },
-          {
-            "date": "2026-11-13",
-            "count": 0
-          },
-          {
-            "date": "2026-11-14",
-            "count": 0
-          },
-          {
-            "date": "2026-11-15",
-            "count": 0
-          },
-          {
-            "date": "2026-11-16",
-            "count": 0
-          },
-          {
-            "date": "2026-11-17",
-            "count": 0
-          },
-          {
-            "date": "2026-11-18",
-            "count": 0
-          },
-          {
-            "date": "2026-11-19",
-            "count": 0
-          },
-          {
-            "date": "2026-11-20",
-            "count": 0
-          },
-          {
-            "date": "2026-11-21",
-            "count": 0
-          },
-          {
-            "date": "2026-11-22",
-            "count": 0
-          },
-          {
-            "date": "2026-11-23",
-            "count": 0
-          },
-          {
-            "date": "2026-11-24",
-            "count": 0
-          },
-          {
-            "date": "2026-11-25",
-            "count": 0
-          },
-          {
-            "date": "2026-11-26",
-            "count": 0
-          },
-          {
-            "date": "2026-11-27",
-            "count": 0
-          },
-          {
-            "date": "2026-11-28",
-            "count": 0
-          },
-          {
-            "date": "2026-11-29",
-            "count": 0
-          },
-          {
-            "date": "2026-11-30",
-            "count": 0
-          },
-          {
-            "date": "2026-12-01",
-            "count": 0
-          },
-          {
-            "date": "2026-12-02",
-            "count": 0
-          },
-          {
-            "date": "2026-12-03",
-            "count": 0
-          }
-        ],
-        "totalCommits": 0,
-        "scope": "Commits on default branches of tracked public repositories; all contributors."
-      }
-    },
-    "television": {
-      "status": "fresh",
-      "lastAttemptAt": "2026-12-03T07:15:40.821Z",
-      "lastSuccessAt": "2026-12-03T07:15:40.821Z",
-      "error": null,
-      "data": {
-        "episodes": [
-          {
-            "id": 3665761,
-            "title": "Nocturne",
-            "episode": "Grey Skies",
-            "season": 1,
-            "number": 7,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3665761/nocturne-1x07-grey-skies",
-            "showUrl": "https://www.tvmaze.com/shows/66811/nocturne",
-            "genres": [
-              "Drama",
-              "Crime",
-              "Thriller"
-            ],
-            "channel": "Apple TV",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3804446,
-            "title": "The Devil's Hour",
-            "episode": "Episode 1",
-            "season": 3,
-            "number": 1,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3804446/the-devils-hour-3x01-episode-1",
-            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
-            "genres": [
-              "Thriller"
-            ],
-            "channel": "Prime Video",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3838305,
-            "title": "The Devil's Hour",
-            "episode": "Episode 2",
-            "season": 3,
-            "number": 2,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3838305/the-devils-hour-3x02-episode-2",
-            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
-            "genres": [
-              "Thriller"
-            ],
-            "channel": "Prime Video",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3838306,
-            "title": "The Devil's Hour",
-            "episode": "Episode 3",
-            "season": 3,
-            "number": 3,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3838306/the-devils-hour-3x03-episode-3",
-            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
-            "genres": [
-              "Thriller"
-            ],
-            "channel": "Prime Video",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3838307,
-            "title": "The Devil's Hour",
-            "episode": "Episode 4",
-            "season": 3,
-            "number": 4,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3838307/the-devils-hour-3x04-episode-4",
-            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
-            "genres": [
-              "Thriller"
-            ],
-            "channel": "Prime Video",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3838308,
-            "title": "The Devil's Hour",
-            "episode": "Episode 5",
-            "season": 3,
-            "number": 5,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3838308/the-devils-hour-3x05-episode-5",
-            "showUrl": "https://www.tvmaze.com/shows/53882/the-devils-hour",
-            "genres": [
-              "Thriller"
-            ],
-            "channel": "Prime Video",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3817390,
-            "title": "Yellowjackets",
-            "episode": "She's Made of Iron, Sir",
-            "season": 4,
-            "number": 3,
-            "date": "2026-12-04",
-            "airstamp": "2026-12-04T12:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3817390/yellowjackets-4x03-shes-made-of-iron-sir",
-            "showUrl": "https://www.tvmaze.com/shows/36672/yellowjackets",
-            "genres": [
-              "Drama",
-              "Horror",
-              "Supernatural"
-            ],
-            "channel": "Paramount+",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3795290,
-            "title": "Honey",
-            "episode": "Episode 5",
-            "season": 1,
-            "number": 5,
-            "date": "2026-12-05",
-            "airstamp": "2026-12-05T06:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3795290/honey-1x05-episode-5",
-            "showUrl": "https://www.tvmaze.com/shows/83585/honey",
-            "genres": [
-              "Romance",
-              "Thriller",
-              "Espionage"
-            ],
-            "channel": "BBC iPlayer",
-            "scope": "Global streaming schedule"
-          },
-          {
-            "id": 3793969,
-            "title": "The Institute",
-            "episode": "The Scraper",
-            "season": 2,
-            "number": 5,
-            "date": "2026-12-06",
-            "airstamp": "2026-12-07T02:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3793969/the-institute-2x05-the-scraper",
-            "showUrl": "https://www.tvmaze.com/shows/77778/the-institute",
-            "genres": [
-              "Horror",
-              "Science-Fiction",
-              "Thriller"
-            ],
-            "channel": "MGM+",
-            "scope": "US broadcast"
-          },
-          {
-            "id": 3829170,
-            "title": "The Terrors of Jordan Mendoza",
-            "episode": "I'm in love!",
-            "season": 1,
-            "number": 13,
-            "date": "2026-12-06",
-            "airstamp": "2026-12-07T05:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3829170/the-terrors-of-jordan-mendoza-1x13-im-in-love",
-            "showUrl": "https://www.tvmaze.com/shows/86450/the-terrors-of-jordan-mendoza",
-            "genres": [
-              "Comedy",
-              "Horror"
-            ],
-            "channel": "Adult Swim",
-            "scope": "US broadcast"
-          },
-          {
-            "id": 3839639,
-            "title": "Fatal Attraction",
-            "episode": "A Plot so Evil",
-            "season": 17,
-            "number": 19,
-            "date": "2026-12-07",
-            "airstamp": "2026-12-08T02:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3839639/fatal-attraction-17x19-a-plot-so-evil",
-            "showUrl": "https://www.tvmaze.com/shows/4887/fatal-attraction",
-            "genres": [
-              "Drama",
-              "Crime",
-              "Thriller"
-            ],
-            "channel": "TV One",
-            "scope": "US broadcast"
-          },
-          {
-            "id": 3839640,
-            "title": "Fatal Attraction",
-            "episode": "Predator's Pull",
-            "season": 17,
-            "number": 20,
-            "date": "2026-12-07",
-            "airstamp": "2026-12-08T03:00:00+00:00",
-            "url": "https://www.tvmaze.com/episodes/3839640/fatal-attraction-17x20-predators-pull",
-            "showUrl": "https://www.tvmaze.com/shows/4887/fatal-attraction",
-            "genres": [
-              "Drama",
-              "Crime",
-              "Thriller"
-            ],
-            "channel": "TV One",
-            "scope": "US broadcast"
-          }
-        ],
-        "days": [
-          {
-            "date": "2026-12-03",
-            "count": 0
-          },
-          {
-            "date": "2026-12-04",
-            "count": 7
-          },
-          {
-            "date": "2026-12-05",
-            "count": 1
-          },
-          {
-            "date": "2026-12-06",
-            "count": 2
-          },
-          {
-            "date": "2026-12-07",
-            "count": 2
-          },
-          {
-            "date": "2026-12-08",
-            "count": 0
-          },
-          {
-            "date": "2026-12-09",
-            "count": 0
-          }
-        ],
-        "genres": [
-          "Horror",
-          "Science-Fiction",
-          "Thriller"
-        ],
-        "languages": [
-          "English"
-        ],
-        "source": "TVmaze"
       }
     }
   }
