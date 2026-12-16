@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T08:32:00.168Z",
+  "generatedAt": "2026-12-16T21:02:47.651Z",
   "timezone": "America/Chicago",
   "displayName": "Austin",
   "owner": "AustinPoulson",
@@ -8,21 +8,21 @@
   "sources": {
     "weather": {
       "status": "fresh",
-      "lastAttemptAt": "2026-12-16T08:32:00.168Z",
-      "lastSuccessAt": "2026-12-16T08:32:00.168Z",
+      "lastAttemptAt": "2026-12-16T21:02:47.651Z",
+      "lastSuccessAt": "2026-12-16T21:02:47.651Z",
       "error": null,
       "data": {
         "location": "Plymouth, Minnesota",
         "timezone": "America/Chicago",
         "current": {
-          "time": "2026-12-16T02:30",
+          "time": "2026-12-16T15:00",
           "interval": 900,
-          "temperature_2m": 11,
-          "apparent_temperature": 2.9,
-          "relative_humidity_2m": 83,
-          "weather_code": 1,
-          "wind_speed_10m": 4.1,
-          "is_day": 0
+          "temperature_2m": 26.9,
+          "apparent_temperature": 18.7,
+          "relative_humidity_2m": 93,
+          "weather_code": 3,
+          "wind_speed_10m": 8.1,
+          "is_day": 1
         },
         "units": {
           "time": "iso8601",
@@ -48,37 +48,37 @@
             73,
             3,
             3,
-            51,
+            3,
             3,
             3,
             3
           ],
           "temperature_2m_max": [
-            28.6,
-            29.9,
-            25.2,
-            34.3,
-            38.3,
-            37.4,
-            35.7
+            30.4,
+            31.9,
+            26.3,
+            38.1,
+            37.5,
+            38.6,
+            34.9
           ],
           "temperature_2m_min": [
-            10.7,
-            20.2,
-            18.2,
-            23.3,
-            30.9,
-            31.2,
-            30.8
+            11.6,
+            21.9,
+            16.6,
+            26.3,
+            29.7,
+            32.7,
+            24.7
           ],
           "precipitation_probability_max": [
-            67,
-            34,
+            51,
+            3,
             0,
             7,
-            5,
+            2,
             3,
-            23
+            15
           ],
           "sunrise": [
             "2026-12-16T07:45",
@@ -272,173 +272,173 @@
           ],
           "temperature_2m": [
             12.5,
-            11.8,
-            11.4,
-            10.8,
-            10.8,
-            10.9,
+            12.2,
+            12.7,
+            12.4,
             12.3,
-            13,
             12.8,
-            15.9,
-            19.7,
-            22.9,
-            25,
-            25.7,
-            25.5,
-            25.3,
+            13.7,
+            14.6,
+            15.2,
+            18.5,
+            21.8,
             25.3,
             25.2,
-            25.8,
-            26.1,
+            26.3,
             26.3,
             26.9,
+            27,
             27.3,
-            27.4,
-            28.6,
-            29.3,
-            27.5,
-            26.7,
             27.8,
-            27.8,
-            26.3,
-            24.7,
-            23.8,
-            25.3,
-            26.8,
-            27.9,
-            29,
-            29.9,
+            28.2,
+            28.4,
             28.7,
-            26.8,
-            25.4,
-            23.4,
-            22.8,
-            22.5,
-            22.1,
-            21.4,
-            21.4,
-            20.5,
-            20.2,
-            20.6,
-            20.1,
-            19.6,
-            19.3,
-            18.9,
-            18.6,
-            18.5,
-            18.2,
-            19.1,
-            20.9,
-            22.4,
-            23.9,
-            24.8,
-            25.2,
-            25,
-            23.9,
-            22.2,
-            22.6,
-            22.5,
-            22.1,
-            21.7,
-            22.1,
-            22.7,
-            23.3,
-            24,
-            24.9,
-            26,
-            27.4,
-            27.9,
-            28.4,
-            28.4,
-            28.6,
-            29.4,
-            30.7,
-            32.2,
-            33.5,
-            33.9,
-            34.1,
-            34.2,
-            33.3,
-            33.5,
-            33.4,
-            33.3,
-            33.1,
-            33.3,
-            33.6,
-            34,
-            33.1,
-            31.1,
-            31.1,
-            32.9,
-            34,
-            35.6,
-            38.2,
-            37.8,
-            37.4,
-            37.4,
-            37.2,
-            36.5,
-            36.5,
-            36.6,
-            36.1,
-            35.4,
-            33.9,
-            32.9,
-            32.5,
-            32,
-            31.6,
-            31.3,
-            31.2,
-            31.3,
-            31.3,
-            31.3,
-            31.3,
-            31.3,
-            31.2,
-            31.2,
-            31.3,
-            31.6,
-            32.1,
-            32.8,
-            33.8,
-            35,
-            36,
-            36.7,
-            37.3,
-            37.4,
-            37.3,
-            36.7,
-            36.2,
-            35.6,
-            34.8,
-            34.2,
-            33.8,
-            33.7,
-            33.5,
-            33.4,
-            33.4,
-            33.3,
-            33.1,
-            32.9,
-            32.6,
-            32.2,
-            31.8,
-            31.9,
-            32.9,
-            34.4,
-            35.5,
-            35.6,
-            35.3,
-            34.9,
-            34.7,
-            34.5,
-            34,
-            33.4,
-            32.6,
+            29,
+            29.8,
+            30.4,
+            29.9,
+            28.2,
+            29.1,
+            28.5,
+            29.1,
+            29,
+            28.7,
+            28,
+            28.3,
+            29.3,
+            29.9,
+            30.8,
             31.9,
             31.4,
-            31.1
+            31,
+            30.5,
+            30,
+            28.9,
+            27.3,
+            25.3,
+            23.6,
+            22.3,
+            21.9,
+            21.9,
+            21.8,
+            20.5,
+            19.7,
+            19.1,
+            19.6,
+            18.8,
+            17.3,
+            16.6,
+            18.5,
+            20.7,
+            22.4,
+            23.8,
+            24.9,
+            25.2,
+            25,
+            24.2,
+            23.3,
+            22.9,
+            22.8,
+            22.7,
+            23.2,
+            24.3,
+            25.1,
+            26.3,
+            28,
+            29.2,
+            29.7,
+            30.2,
+            30.6,
+            30.7,
+            30.6,
+            30.6,
+            31.9,
+            33,
+            34.7,
+            36.5,
+            37.7,
+            38.1,
+            37.8,
+            36.7,
+            35.6,
+            34.5,
+            33.4,
+            32.9,
+            32.7,
+            32.3,
+            31.1,
+            29.9,
+            29.9,
+            30.2,
+            30.4,
+            29.7,
+            29.9,
+            30.6,
+            30.4,
+            30.2,
+            32.2,
+            33.1,
+            35.3,
+            36.5,
+            37.4,
+            36.9,
+            36.1,
+            34.6,
+            33.8,
+            33.5,
+            33.4,
+            33.5,
+            33.5,
+            33.5,
+            33.3,
+            33.3,
+            33.3,
+            33.1,
+            32.8,
+            32.8,
+            32.8,
+            32.8,
+            32.9,
+            33.2,
+            33.8,
+            35.1,
+            36.7,
+            38,
+            38.5,
+            38.6,
+            38.5,
+            38,
+            37.2,
+            36.6,
+            36.7,
+            37.2,
+            37.3,
+            36.6,
+            35.7,
+            34.9,
+            34.4,
+            33.8,
+            33.5,
+            33.2,
+            33,
+            32.9,
+            33,
+            33.2,
+            33.3,
+            33.2,
+            33.1,
+            32.8,
+            32.2,
+            31.4,
+            30.6,
+            29.7,
+            28.7,
+            27.9,
+            27.3,
+            26.8,
+            26.4,
+            25.8,
+            25.2
           ],
           "precipitation_probability": [
             0,
@@ -450,33 +450,33 @@
             0,
             0,
             0,
-            2,
-            3,
-            6,
-            12,
-            19,
-            29,
-            44,
+            0,
+            1,
+            5,
+            20,
             51,
-            67,
-            52,
-            38,
-            53,
-            44,
-            38,
+            39,
+            43,
             34,
-            34,
-            29,
-            4,
-            4,
-            3,
-            2,
+            36,
+            46,
+            30,
+            21,
+            25,
+            20,
+            8,
             3,
             1,
             1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
             1,
-            1,
-            1,
+            0,
             0,
             0,
             0,
@@ -520,24 +520,66 @@
             3,
             3,
             3,
-            4,
-            4,
-            4,
-            4,
-            4,
-            4,
             7,
             7,
             7,
             7,
             7,
             7,
-            5,
-            5,
-            5,
-            5,
-            5,
-            5,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
             3,
             3,
             3,
@@ -550,42 +592,6 @@
             1,
             1,
             1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            2,
-            2,
-            2,
-            2,
-            2,
-            2,
-            1,
-            1,
-            1,
-            1,
-            1,
-            1,
-            2,
-            2,
-            2,
-            2,
-            2,
-            2,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            2,
-            2,
-            2,
-            2,
-            2,
-            2,
             1,
             1,
             1,
@@ -598,25 +604,28 @@
             8,
             8,
             8,
-            19,
-            19,
-            19,
-            19,
-            19,
-            19,
-            23,
-            23,
-            23,
-            23,
-            23
+            15,
+            15,
+            15,
+            15,
+            15
           ],
           "weather_code": [
             0,
             0,
             0,
-            1,
+            0,
+            0,
+            0,
+            2,
             3,
             3,
+            2,
+            3,
+            3,
+            3,
+            73,
+            71,
             3,
             3,
             3,
@@ -626,89 +635,74 @@
             3,
             3,
             71,
-            73,
-            73,
-            71,
             3,
             3,
             3,
             3,
-            73,
             3,
             3,
             3,
-            2,
+            3,
+            3,
+            1,
+            0,
+            1,
+            1,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
             3,
             3,
             3,
             0,
-            0,
-            0,
-            0,
-            2,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
             0,
             0,
             1,
-            2,
-            3,
-            3,
-            3,
-            3,
-            2,
-            2,
-            1,
-            1,
             0,
             0,
-            3,
-            2,
-            2,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            51,
-            51,
-            51,
-            51,
-            51,
-            3,
-            3,
-            3,
-            2,
+            0,
+            0,
+            0,
+            0,
             1,
             3,
             3,
@@ -717,6 +711,30 @@
             3,
             3,
             3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            1,
+            2,
+            2,
+            1,
+            0,
+            0,
+            2,
             3,
             3,
             3,
@@ -757,27 +775,9 @@
             3,
             3,
             3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
-            3,
+            2,
+            2,
+            2,
             3
           ]
         }
@@ -785,98 +785,97 @@
     },
     "horror": {
       "status": "fresh",
-      "lastAttemptAt": "2026-12-16T08:32:00.168Z",
-      "lastSuccessAt": "2026-12-16T08:32:00.168Z",
+      "lastAttemptAt": "2026-12-16T21:02:47.651Z",
+      "lastSuccessAt": "2026-12-16T21:02:47.651Z",
       "error": null,
       "data": {
         "stories": [
           {
-            "id": "https://bloody-disgusting.com/?p=3978402",
-            "title": "An AI Girlfriend To Turn Deadly in ‘Love Experience’ From ‘Best Wishes To All’ Director",
-            "url": "https://bloody-disgusting.com/movie/3978402/new-group-director-love-experience/",
-            "publishedAt": "2026-12-14T15:16:32.000Z",
-            "topics": [
-              "Tech & identity"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978324",
-            "title": "The Gore-Soaked Cult Alien Horror Movie ‘XTRO’ Is Coming to 4K UHD With New Extras",
-            "url": "https://bloody-disgusting.com/home-video/3978324/xtro-4k-release/",
-            "publishedAt": "2026-12-11T19:12:23.000Z",
-            "topics": [
-              "Folk & ritual",
-              "Horror"
-            ],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978624",
-            "title": "Jessica Rothe’s ‘Imposters’ Unveils All-New Poster",
-            "url": "https://bloody-disgusting.com/movie/3978624/imposters-movie-jessica-rothe-charlie-barnett/",
-            "publishedAt": "2026-12-15T23:07:37.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978616",
-            "title": "Curry Barker Says ‘Obsession 2’ Reports Are a “Total Lie” and Clarifies Ending Fan Theory",
-            "url": "https://bloody-disgusting.com/movie/3978616/obsession-2-reports-debunked-curry-barker-inde-navarrette/",
-            "publishedAt": "2026-12-15T21:23:03.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978615",
-            "title": "‘Werwulf’, ‘Obsession’ and ‘The Bride!’ Made 2027 Academy Awards Shortlist in Multiple Categories",
-            "url": "https://bloody-disgusting.com/movie/3978615/werwulf-obsession-and-the-bride-made-2027-academy-awards-shortlist-in-multiple-categories/",
-            "publishedAt": "2026-12-15T21:10:41.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978591",
-            "title": "Robert Eggers Talks the Uncompromising Intensity of ‘Werwulf’ and the Scene Going Straight to Blu-ray [EXCLUSIVE]",
-            "url": "https://bloody-disgusting.com/exclusives/3978591/werwulf-robert-eggers-interview-explained-deleted-scene/",
-            "publishedAt": "2026-12-15T19:40:07.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978589",
-            "title": "‘Ringu’ and ‘Ju-On: The Grudge’ Team Up for a J-Horror Double Feature in Theaters Next Month",
-            "url": "https://bloody-disgusting.com/movie/3978589/ringu-and-ju-on-the-grudge-head-to-cinemark-theatres-next-month/",
-            "publishedAt": "2026-12-15T19:05:49.000Z",
+            "id": "https://bloody-disgusting.com/?p=3978768",
+            "title": "‘Nervous’ Director Abner Pastoll Helms First Fully Korean-language Psychological Horror Movie",
+            "url": "https://bloody-disgusting.com/movie/3978768/nervous-director-abner-pastoll-helms-first-fully-korean-language-psychological-horror-movie/",
+            "publishedAt": "2026-12-16T20:45:23.000Z",
             "topics": [
               "Horror"
             ],
             "source": "Bloody Disgusting"
           },
           {
-            "id": "https://bloody-disgusting.com/?p=3978577",
-            "title": "Criterion Collection Is Bringing Stanley Kubrick’s ‘The Shining’ to 4K With Two Restored Cuts",
-            "url": "https://bloody-disgusting.com/home-video/3978577/criterion-collection-is-bringing-stanley-kubricks-the-shining-to-4k-with-two-restored-cuts/",
-            "publishedAt": "2026-12-15T18:18:24.000Z",
+            "id": "https://bloody-disgusting.com/?p=3978748",
+            "title": "New Snake Plissken Comic Coming in 2027 With ‘Escape From New York: Escape From Tokyo’",
+            "url": "https://bloody-disgusting.com/news/3978748/escape-from-new-york-escape-from-tokyo-comic-snake-plissken/",
+            "publishedAt": "2026-12-16T20:40:30.000Z",
             "topics": [],
             "source": "Bloody Disgusting"
           },
           {
-            "id": "https://bloody-disgusting.com/?p=3978505",
-            "title": "‘Evil Dead Burn’s Sébastien Vaniček Reportedly Directing New ‘Alien’ Movie",
-            "url": "https://bloody-disgusting.com/movie/3978505/alien-movie-sequel-sebastien-vanicek-romulus-evil-dead-burn/",
-            "publishedAt": "2026-12-15T18:14:01.000Z",
-            "topics": [],
-            "source": "Bloody Disgusting"
-          },
-          {
-            "id": "https://bloody-disgusting.com/?p=3978563",
-            "title": "Supernatural Revenge Thriller ‘Day Drinker’ Starring Johnny Depp Gets New Gothic Poster",
-            "url": "https://bloody-disgusting.com/movie/3978563/supernatural-revenge-thriller-day-drinker-starring-johnny-depp-gets-new-gothic-poster/",
-            "publishedAt": "2026-12-15T17:37:46.000Z",
+            "id": "https://bloody-disgusting.com/?p=3978739",
+            "title": "Josh Hartnett Joins Jessica Rothe in Ride-Share Thriller ‘Seeker’",
+            "url": "https://bloody-disgusting.com/movie/3978739/seeker-movie-josh-hartnett-jessica-rothe/",
+            "publishedAt": "2026-12-16T19:29:11.000Z",
             "topics": [
               "Horror"
             ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978636",
+            "title": "Exclusive ‘Marked’ Trailer Unleashes a New Take on Terror for Tubi",
+            "url": "https://bloody-disgusting.com/news/3978636/marked-trailer-tubi-streaming-andreas-eskander/",
+            "publishedAt": "2026-12-16T19:01:47.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978729",
+            "title": "Netflix Bosses Confirm No ‘Below’ Season 2 After Streaming Success",
+            "url": "https://bloody-disgusting.com/news/3978729/netflix-below-season-2-josh-hartnett/",
+            "publishedAt": "2026-12-16T18:24:19.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978730",
+            "title": "Maika Monroe and Joe Keery Battle a Demonic Pact in New Horror Anthology ‘Blood Covenant’ Trailer",
+            "url": "https://bloody-disgusting.com/movie/3978730/maika-monroe-and-joe-keery-battle-a-demonic-pact-in-new-horror-anthology-blood-covenant-trailer/",
+            "publishedAt": "2026-12-16T18:03:42.000Z",
+            "topics": [
+              "Horror"
+            ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978627",
+            "title": "15 Things We Learned from the ‘MadS’ Commentary",
+            "url": "https://bloody-disgusting.com/editorials/3978627/15-things-we-learned-from-the-mads-commentary/",
+            "publishedAt": "2026-12-16T18:00:45.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978716",
+            "title": "Fangoria Studios Releasing ‘Gorezone Vol. 1’ Horror Anthology Movie",
+            "url": "https://bloody-disgusting.com/movie/3978716/fangoria-studios-gorezone-vol-1-horror-anthology-movie/",
+            "publishedAt": "2026-12-16T16:33:59.000Z",
+            "topics": [
+              "Horror"
+            ],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978709",
+            "title": "‘Play House’ Teaser Invites You Into ‘Mr. Morton’s Monster Alley’ Ahead of Trailer Reveal Tomorrow",
+            "url": "https://bloody-disgusting.com/movie/3978709/play-house-teaser-invites-you-into-mr-mortons-monster-alley-ahead-of-trailer-reveal-tomorrow/",
+            "publishedAt": "2026-12-16T16:04:15.000Z",
+            "topics": [],
+            "source": "Bloody Disgusting"
+          },
+          {
+            "id": "https://bloody-disgusting.com/?p=3978712",
+            "title": "Netflix Sets January Debut For Guillermo del Toro’s ‘Frankenstein: The Reborn Cut’",
+            "url": "https://bloody-disgusting.com/movie/3978712/netflix-sets-january-debut-for-guillermo-del-toros-frankenstein-the-reborn-cut/",
+            "publishedAt": "2026-12-16T16:00:32.000Z",
+            "topics": [],
             "source": "Bloody Disgusting"
           }
         ],
@@ -885,47 +884,22 @@
     },
     "news": {
       "status": "fresh",
-      "lastAttemptAt": "2026-12-16T08:32:00.168Z",
-      "lastSuccessAt": "2026-12-16T08:32:00.168Z",
+      "lastAttemptAt": "2026-12-16T21:02:47.651Z",
+      "lastSuccessAt": "2026-12-16T21:02:47.651Z",
       "error": null,
       "data": {
         "stories": [
           {
-            "id": 50905922,
-            "title": "Browser in the Agent API",
-            "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50905922",
-            "publishedAt": "2026-12-15T15:13:59.000Z",
-            "score": 91,
-            "comments": 57,
+            "id": 50917360,
+            "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+            "url": "https://cloud-lab-lovis.vercel.app/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50917360",
+            "publishedAt": "2026-12-16T10:14:21.000Z",
+            "score": 413,
+            "comments": 81,
             "topics": [
-              "AI & agents",
-              "Web & tools"
-            ]
-          },
-          {
-            "id": 50865383,
-            "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-            "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50865383",
-            "publishedAt": "2026-12-12T13:23:07.000Z",
-            "score": 70,
-            "comments": 51,
-            "topics": [
-              "AI & agents",
-              "Systems & privacy"
-            ]
-          },
-          {
-            "id": 50899404,
-            "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50899404",
-            "publishedAt": "2026-12-15T00:41:50.000Z",
-            "score": 919,
-            "comments": 437,
-            "topics": [
-              "AI & agents"
+              "Web & tools",
+              "Graphics"
             ]
           },
           {
@@ -934,58 +908,10 @@
             "url": "https://openintelligence.foundation/protect-open-models/",
             "discussionUrl": "https://news.ycombinator.com/item?id=50913048",
             "publishedAt": "2026-12-16T00:36:57.000Z",
-            "score": 736,
-            "comments": 255,
+            "score": 1140,
+            "comments": 386,
             "topics": [
               "Systems & privacy"
-            ]
-          },
-          {
-            "id": 50905666,
-            "title": "Go Contributions in the LLM Era",
-            "url": "https://go.dev/blog/llm-era",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50905666",
-            "publishedAt": "2026-12-15T14:53:47.000Z",
-            "score": 415,
-            "comments": 147,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50910525,
-            "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-            "url": "https://www.health100.com/phr_privacy_policy",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50910525",
-            "publishedAt": "2026-12-15T20:48:44.000Z",
-            "score": 367,
-            "comments": 103,
-            "topics": [
-              "Systems & privacy"
-            ]
-          },
-          {
-            "id": 50911359,
-            "title": "AI was cheap until we couldn't work without it",
-            "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
-            "publishedAt": "2026-12-15T21:57:34.000Z",
-            "score": 211,
-            "comments": 258,
-            "topics": [
-              "AI & agents"
-            ]
-          },
-          {
-            "id": 50906767,
-            "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-            "url": "https://jo3-l.dev/posts/chonky-sdk/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50906767",
-            "publishedAt": "2026-12-15T16:19:24.000Z",
-            "score": 209,
-            "comments": 115,
-            "topics": [
-              "AI & agents"
             ]
           },
           {
@@ -994,44 +920,152 @@
             "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
             "discussionUrl": "https://news.ycombinator.com/item?id=50914441",
             "publishedAt": "2026-12-16T03:26:39.000Z",
-            "score": 180,
-            "comments": 109,
+            "score": 485,
+            "comments": 276,
             "topics": [
               "AI & agents"
             ]
           },
           {
-            "id": 50913292,
-            "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-            "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50913292",
-            "publishedAt": "2026-12-16T01:02:34.000Z",
-            "score": 59,
-            "comments": 54,
+            "id": 50921426,
+            "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+            "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
+            "publishedAt": "2026-12-16T15:54:59.000Z",
+            "score": 461,
+            "comments": 187,
             "topics": [
               "AI & agents"
             ]
           },
           {
-            "id": 50907117,
-            "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
-            "url": "https://kybersql.com/whitepaper",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50907117",
-            "publishedAt": "2026-12-15T16:42:00.000Z",
-            "score": 59,
-            "comments": 17,
+            "id": 50911359,
+            "title": "AI was cheap until we couldn't work without it",
+            "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50911359",
+            "publishedAt": "2026-12-15T21:57:34.000Z",
+            "score": 371,
+            "comments": 424,
             "topics": [
-              "Systems & privacy"
+              "AI & agents"
             ]
           },
           {
-            "id": 50906326,
-            "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-            "url": "https://arxiv.org/abs/2612.19018",
-            "discussionUrl": "https://news.ycombinator.com/item?id=50906326",
-            "publishedAt": "2026-12-15T15:44:26.000Z",
-            "score": 54,
-            "comments": 3,
+            "id": 50921788,
+            "title": "Allstate has been attacked almost continuously by AI tools",
+            "url": "https://www.allstate.com/serviceupdate",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
+            "publishedAt": "2026-12-16T16:22:03.000Z",
+            "score": 326,
+            "comments": 249,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50920909,
+            "title": "Opensky – Open-source alternative to OpenAI Skydive",
+            "url": "https://github.com/saadkamal/opensky",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
+            "publishedAt": "2026-12-16T15:19:06.000Z",
+            "score": 319,
+            "comments": 93,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50921804,
+            "title": "AI undermines decades of research on effective problem solving",
+            "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
+            "publishedAt": "2026-12-16T16:23:17.000Z",
+            "score": 222,
+            "comments": 95,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50922254,
+            "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+            "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
+            "publishedAt": "2026-12-16T16:53:55.000Z",
+            "score": 176,
+            "comments": 58,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50921838,
+            "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+            "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
+            "publishedAt": "2026-12-16T16:24:50.000Z",
+            "score": 168,
+            "comments": 159,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50919046,
+            "title": "Dynamic Weird Machine Programming",
+            "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50919046",
+            "publishedAt": "2026-12-16T13:05:07.000Z",
+            "score": 97,
+            "comments": 53,
+            "topics": [
+              "Web & tools"
+            ]
+          },
+          {
+            "id": 50924467,
+            "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+            "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
+            "publishedAt": "2026-12-16T19:15:05.000Z",
+            "score": 65,
+            "comments": 16,
+            "topics": [
+              "AI & agents"
+            ]
+          },
+          {
+            "id": 50921576,
+            "title": "Some final thoughts for the students in my grad programming languages class",
+            "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921576",
+            "publishedAt": "2026-12-16T16:05:36.000Z",
+            "score": 45,
+            "comments": 21,
+            "topics": [
+              "Web & tools"
+            ]
+          },
+          {
+            "id": 50922999,
+            "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
+            "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50922999",
+            "publishedAt": "2026-12-16T17:44:53.000Z",
+            "score": 35,
+            "comments": 0,
+            "topics": [
+              "Web & tools"
+            ]
+          },
+          {
+            "id": 50921499,
+            "title": "Advancing the Model Hardware Standard with Arm",
+            "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50921499",
+            "publishedAt": "2026-12-16T16:00:13.000Z",
+            "score": 9,
+            "comments": 2,
             "topics": [
               "AI & agents"
             ]
@@ -1040,30 +1074,209 @@
         "topics": [
           {
             "name": "AI & agents",
-            "count": 9
+            "count": 10
           },
           {
             "name": "Web & tools",
-            "count": 1
+            "count": 4
           },
           {
             "name": "Graphics",
-            "count": 0
+            "count": 1
           },
           {
             "name": "Systems & privacy",
-            "count": 4
+            "count": 1
           }
         ],
-        "sampledCount": 60,
-        "matchedCount": 12,
+        "sampledCount": 59,
+        "matchedCount": 15,
         "source": "Hacker News"
+      }
+    },
+    "github": {
+      "status": "fresh",
+      "lastAttemptAt": "2026-12-16T21:02:47.651Z",
+      "lastSuccessAt": "2026-12-16T21:02:47.651Z",
+      "error": null,
+      "data": {
+        "owner": "AustinPoulson",
+        "repositories": [
+          {
+            "name": "abyss",
+            "url": "https://github.com/AustinPoulson/abyss",
+            "description": "",
+            "language": "JavaScript",
+            "stars": 0,
+            "pushedAt": "2026-09-16T16:13:04Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          },
+          {
+            "name": "HomePage",
+            "url": "https://github.com/AustinPoulson/HomePage",
+            "description": "Custom home page for my browser",
+            "language": "JavaScript",
+            "stars": 0,
+            "pushedAt": "2025-08-04T22:02:04Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          },
+          {
+            "name": "devScripts",
+            "url": "https://github.com/AustinPoulson/devScripts",
+            "description": "Some scripts to make dev work easier",
+            "language": "Batchfile",
+            "stars": 0,
+            "pushedAt": "2024-03-24T02:41:31Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          },
+          {
+            "name": "RataTaskr",
+            "url": "https://github.com/AustinPoulson/RataTaskr",
+            "description": "Library of tools to aggregate data",
+            "language": "JavaScript",
+            "stars": 0,
+            "pushedAt": "2024-12-03T23:30:50Z",
+            "commits": 0,
+            "openPulls": 0,
+            "openIssues": 0,
+            "issueCountCapped": false,
+            "pullCountCapped": false
+          }
+        ],
+        "activity": [
+          {
+            "date": "2026-11-19",
+            "count": 0
+          },
+          {
+            "date": "2026-11-20",
+            "count": 0
+          },
+          {
+            "date": "2026-11-21",
+            "count": 0
+          },
+          {
+            "date": "2026-11-22",
+            "count": 0
+          },
+          {
+            "date": "2026-11-23",
+            "count": 0
+          },
+          {
+            "date": "2026-11-24",
+            "count": 0
+          },
+          {
+            "date": "2026-11-25",
+            "count": 0
+          },
+          {
+            "date": "2026-11-26",
+            "count": 0
+          },
+          {
+            "date": "2026-11-27",
+            "count": 0
+          },
+          {
+            "date": "2026-11-28",
+            "count": 0
+          },
+          {
+            "date": "2026-11-29",
+            "count": 0
+          },
+          {
+            "date": "2026-11-30",
+            "count": 0
+          },
+          {
+            "date": "2026-12-01",
+            "count": 0
+          },
+          {
+            "date": "2026-12-02",
+            "count": 0
+          },
+          {
+            "date": "2026-12-03",
+            "count": 0
+          },
+          {
+            "date": "2026-12-04",
+            "count": 0
+          },
+          {
+            "date": "2026-12-05",
+            "count": 0
+          },
+          {
+            "date": "2026-12-06",
+            "count": 0
+          },
+          {
+            "date": "2026-12-07",
+            "count": 0
+          },
+          {
+            "date": "2026-12-08",
+            "count": 0
+          },
+          {
+            "date": "2026-12-09",
+            "count": 0
+          },
+          {
+            "date": "2026-12-10",
+            "count": 0
+          },
+          {
+            "date": "2026-12-11",
+            "count": 0
+          },
+          {
+            "date": "2026-12-12",
+            "count": 0
+          },
+          {
+            "date": "2026-12-13",
+            "count": 0
+          },
+          {
+            "date": "2026-12-14",
+            "count": 0
+          },
+          {
+            "date": "2026-12-15",
+            "count": 0
+          },
+          {
+            "date": "2026-12-16",
+            "count": 0
+          }
+        ],
+        "totalCommits": 0,
+        "scope": "Commits on default branches of tracked public repositories; all contributors."
       }
     },
     "television": {
       "status": "fresh",
-      "lastAttemptAt": "2026-12-16T08:32:00.168Z",
-      "lastSuccessAt": "2026-12-16T08:32:00.168Z",
+      "lastAttemptAt": "2026-12-16T21:02:47.651Z",
+      "lastSuccessAt": "2026-12-16T21:02:47.651Z",
       "error": null,
       "data": {
         "episodes": [
@@ -1232,185 +1445,6 @@
           "English"
         ],
         "source": "TVmaze"
-      }
-    },
-    "github": {
-      "status": "stale",
-      "lastAttemptAt": "2026-12-16T08:32:00.168Z",
-      "lastSuccessAt": "2026-12-15T13:54:38.236Z",
-      "error": "HTTP 503 from api.github.com",
-      "data": {
-        "owner": "AustinPoulson",
-        "repositories": [
-          {
-            "name": "abyss",
-            "url": "https://github.com/AustinPoulson/abyss",
-            "description": "",
-            "language": "JavaScript",
-            "stars": 0,
-            "pushedAt": "2026-09-16T16:13:04Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          },
-          {
-            "name": "HomePage",
-            "url": "https://github.com/AustinPoulson/HomePage",
-            "description": "Custom home page for my browser",
-            "language": "JavaScript",
-            "stars": 0,
-            "pushedAt": "2025-08-04T22:02:04Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          },
-          {
-            "name": "devScripts",
-            "url": "https://github.com/AustinPoulson/devScripts",
-            "description": "Some scripts to make dev work easier",
-            "language": "Batchfile",
-            "stars": 0,
-            "pushedAt": "2024-03-24T02:41:31Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          },
-          {
-            "name": "RataTaskr",
-            "url": "https://github.com/AustinPoulson/RataTaskr",
-            "description": "Library of tools to aggregate data",
-            "language": "JavaScript",
-            "stars": 0,
-            "pushedAt": "2024-12-03T23:30:50Z",
-            "commits": 0,
-            "openPulls": 0,
-            "openIssues": 0,
-            "issueCountCapped": false,
-            "pullCountCapped": false
-          }
-        ],
-        "activity": [
-          {
-            "date": "2026-11-18",
-            "count": 0
-          },
-          {
-            "date": "2026-11-19",
-            "count": 0
-          },
-          {
-            "date": "2026-11-20",
-            "count": 0
-          },
-          {
-            "date": "2026-11-21",
-            "count": 0
-          },
-          {
-            "date": "2026-11-22",
-            "count": 0
-          },
-          {
-            "date": "2026-11-23",
-            "count": 0
-          },
-          {
-            "date": "2026-11-24",
-            "count": 0
-          },
-          {
-            "date": "2026-11-25",
-            "count": 0
-          },
-          {
-            "date": "2026-11-26",
-            "count": 0
-          },
-          {
-            "date": "2026-11-27",
-            "count": 0
-          },
-          {
-            "date": "2026-11-28",
-            "count": 0
-          },
-          {
-            "date": "2026-11-29",
-            "count": 0
-          },
-          {
-            "date": "2026-11-30",
-            "count": 0
-          },
-          {
-            "date": "2026-12-01",
-            "count": 0
-          },
-          {
-            "date": "2026-12-02",
-            "count": 0
-          },
-          {
-            "date": "2026-12-03",
-            "count": 0
-          },
-          {
-            "date": "2026-12-04",
-            "count": 0
-          },
-          {
-            "date": "2026-12-05",
-            "count": 0
-          },
-          {
-            "date": "2026-12-06",
-            "count": 0
-          },
-          {
-            "date": "2026-12-07",
-            "count": 0
-          },
-          {
-            "date": "2026-12-08",
-            "count": 0
-          },
-          {
-            "date": "2026-12-09",
-            "count": 0
-          },
-          {
-            "date": "2026-12-10",
-            "count": 0
-          },
-          {
-            "date": "2026-12-11",
-            "count": 0
-          },
-          {
-            "date": "2026-12-12",
-            "count": 0
-          },
-          {
-            "date": "2026-12-13",
-            "count": 0
-          },
-          {
-            "date": "2026-12-14",
-            "count": 0
-          },
-          {
-            "date": "2026-12-15",
-            "count": 0
-          }
-        ],
-        "totalCommits": 0,
-        "scope": "Commits on default branches of tracked public repositories; all contributors."
       }
     }
   }
